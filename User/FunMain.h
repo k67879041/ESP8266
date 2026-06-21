@@ -1,0 +1,16 @@
+
+#ifndef __FUNMAIN_H
+#define __FUNMAIN_H
+
+#include "main.h"
+#include "stdio.h"
+#include "string.h "
+#include "gpio.h"
+#include "usart.h"
+#include "i2c.h"
+#include "bsp_oled.h"
+
+void vFunInit(void);
+void vFunLoop(void);
+
+#endif
